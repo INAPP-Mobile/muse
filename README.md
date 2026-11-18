@@ -53,7 +53,7 @@ Railway provides compute, TLS at the edge, a public URL, and a persistent volume
 5. **Click Deploy on Railway** and fill in the required tokens
 6. **Wait for provisioning** (~2-3 minutes for first build)
 7. **Invite the bot** to your Discord server using the OAuth2 URL generator (scopes: `bot`, `applications.commands`; permissions: Connect, Speak, Send Messages)
-8. **Use `/play <query>`** in a voice channel to start playing music
+8. **Use `/play {query}`** in a voice channel to start playing music
 
 ## Architecture
 
@@ -113,15 +113,15 @@ Railway provides compute, TLS at the edge, a public URL, and a persistent volume
 
 Once deployed and invited to your server, use these slash commands:
 
-- `/play <query>` — play a song or add to queue
+- `/play {query}` — play a song or add to queue
 - `/skip` — skip the current track
 - `/stop` — stop playback and clear queue
 - `/queue` — view the current queue
 - `/nowplaying` — see what's currently playing
 - `/volume <0-100>` — set playback volume
 - `/config set-reduce-vol-when-voice true/false` — toggle volume ducking
-- `/favorites add <query>` — save a favorite search
-- `/favorites play <name>` — play a saved favorite
+- `/favorites add {query}` — save a favorite search
+- `/favorites play {name}` — play a saved favorite
 
 ## Volume & Ducking
 
