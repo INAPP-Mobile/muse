@@ -19,13 +19,13 @@
   },
   "SPOTIFY_CLIENT_ID": {
     "name": "SPOTIFY_CLIENT_ID",
-    "description": "Spotify API client ID. Optional — enables resolving Spotify tracks, albums and playlists.",
+    "description": "Spotify API client ID. Optional \u2014 enables resolving Spotify tracks, albums and playlists.",
     "isOptional": true,
     "defaultValue": ""
   },
   "SPOTIFY_CLIENT_SECRET": {
     "name": "SPOTIFY_CLIENT_SECRET",
-    "description": "Spotify API client secret. Optional — required only if SPOTIFY_CLIENT_ID is set.",
+    "description": "Spotify API client secret. Optional \u2014 required only if SPOTIFY_CLIENT_ID is set.",
     "isOptional": true,
     "defaultValue": ""
   },

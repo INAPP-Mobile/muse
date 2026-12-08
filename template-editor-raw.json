@@ -1,31 +1,35 @@
 {
   "DISCORD_TOKEN": {
-    "value": "your-discord-bot-token",
+    "value": "",
     "description": "Discord bot token. Create an application at https://discord.com/developers/applications, add a Bot, then copy its token."
   },
   "DISCORD_CLIENT_ID": {
-    "value": "1000000000000000001",
+    "value": "",
     "description": "Discord application client ID (Developer Portal -> General Information -> Application ID). Used to build the bot invite link."
   },
   "DISCORD_CLIENT_SECRET": {
-    "value": "your-discord-client-secret",
-    "description": "Discord application client secret. Optional — only used to generate an OAuth2 invite link."
+    "value": "",
+    "description": "Discord application client secret. Optional \u2014 only used to generate an OAuth2 invite link.",
+    "isOptional": true
   },
   "YOUTUBE_API_KEY": {
-    "value": "your-youtube-api-key",
+    "value": "",
     "description": "YouTube Data API v3 key from https://console.cloud.google.com/apis/credentials. Required for YouTube search and playback."
   },
   "YOUTUBE_COOKIE": {
-    "value": "CONSENT=YES+cb; VISITOR_INFO1_LIVE=XXXXXXXXXXX; YSC=XXXXXXXXXXX",
-    "description": "YouTube cookies string. Optional — may help with age-restricted videos."
+    "value": "",
+    "description": "YouTube cookies string. Optional \u2014 may help with age-restricted videos.",
+    "isOptional": true
   },
   "SPOTIFY_CLIENT_ID": {
-    "value": "00000000000000000000000000000000",
-    "description": "Spotify API client ID. Optional — enables resolving Spotify tracks, albums and playlists."
+    "value": "",
+    "description": "Spotify API client ID. Optional \u2014 enables resolving Spotify tracks, albums and playlists.",
+    "isOptional": true
   },
   "SPOTIFY_CLIENT_SECRET": {
-    "value": "00000000000000000000000000000000",
-    "description": "Spotify API client secret. Optional — required only if SPOTIFY_CLIENT_ID is set."
+    "value": "",
+    "description": "Spotify API client secret. Optional \u2014 required only if SPOTIFY_CLIENT_ID is set.",
+    "isOptional": true
   },
   "DATA_DIR": {
     "value": "/data",
