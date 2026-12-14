@@ -9,7 +9,7 @@
 # /data to persist them. A docker VOLUME instruction is deliberately NOT used:
 # the Railway builder rejects it ("docker VOLUME ... is not supported").
 
-FROM ghcr.io/museofficial/muse:2.11.8-yt-dlp
+FROM ghcr.io/museofficial/muse:2.12.2-yt-dlp@sha256:35044d85c0a960451868955b04e45b25072529194251239452fb8130d686b50c
 
 # Upstream image sets WORKDIR /usr/app; dist/ and node_modules resolve from there.
 WORKDIR /usr/app
